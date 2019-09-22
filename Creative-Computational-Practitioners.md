@@ -2,7 +2,7 @@ Preparing for this class, I reached out on Twitter with [this question](https://
 
 The list below is the responses. You might write about someone from here for your essay - or you might pick someone entirely different...enjoy! 
 
-* Lillian F. Schwartz -www.lillian.com     
+* Lillian F. Schwartz - www.lillian.com     
 * Lauren McCarthy - http://lauren-mccarthy.com 
 * Golan Levin - http://flong.com 
 * Casey REAS - http://reas.com 
@@ -14,7 +14,7 @@ The list below is the responses. You might write about someone from here for you
 * Lia - http://www.liaworks.com/  
 * Paul Prudence - https://transphormetic.com/ 
 * Nicole Aptekar - http://nicoleaptekar.com/
-* Caroline Sinders - https://carolinesinders.com/ @caroline sinders
+* Caroline Sinders - https://carolinesinders.com/ 
 * Melanie hoff - https://melanie-hoff.com/
 * Erica Scourti - http://www.ericascourti.com/ 
 * Jane Friedhoff - www.janefriedhoff.com 
@@ -29,15 +29,15 @@ The list below is the responses. You might write about someone from here for you
 * Manolo Gamboa Naon - http://manoloide.com 
 * Frederik Vanhoutte - http://wblut.com 
 * R. Luke Dubois - http://lukedubois.com/ 
-* Gene Kogan - https://genekogan.com/ @genekogan
+* Gene Kogan - https://genekogan.com/ 
 * Irene (Tokini) Fubara-Manuel - https://www.instagram.com/otokini/
-* Zach Lieberman - http://zach.li/ @zachlieberman
-* Rachel Clancy - clancy4u.co.uk @_fance
-* Jer Thorpe - https://www.jerthorp.com/ @jerthorpe
-* Carla Gannis - http://carlagannis.com/ @carlagannis
-* Sougwen Chun - https://sougwen.com/ @sougwen
-* Lara Grant - http://lara-grant.com/ @pushreset
-* Micah Elizabeth Scott - https://scanlime.org/ @scanlime
+* Zach Lieberman - http://zach.li/
+* Rachel Clancy - clancy4u.co.uk 
+* Jer Thorpe - https://www.jerthorp.com/ 
+* Carla Gannis - http://carlagannis.com/ 
+* Sougwen Chun - https://sougwen.com/ 
+* Lara Grant - http://lara-grant.com/ 
+* Micah Elizabeth Scott - https://scanlime.org/ 
 * Stephanie Dinkins - https://www.stephaniedinkins.com/ 
 * Vera Molnar http://veramolnar.com
 * Phoenix Perry - http://phoenixperry.com/
