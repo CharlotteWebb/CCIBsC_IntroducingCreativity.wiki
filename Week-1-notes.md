@@ -34,7 +34,7 @@ Let's think about the way we want to learn together throughout this unit. Some o
 Do these resonate? Do we as a group want to add more? 
 
 ## Lessons for students (and teachers) 
-Let's read through this [https://medium.com/@zachlieberman/lessons-for-students-cf1acf200ee#.cee1uz3mx](article by Zach Lieberman). It's got some lovely tips in it. 
+Let's read through this [article by Zach Lieberman](https://medium.com/@zachlieberman/lessons-for-students-cf1acf200ee#.cee1uz3mx). It's got some lovely tips in it. 
 
 ![L'origin du monde painting by Gustav Courbet 1866](https://thearthistoryroom.files.wordpress.com/2016/02/image6.jpeg)
 
