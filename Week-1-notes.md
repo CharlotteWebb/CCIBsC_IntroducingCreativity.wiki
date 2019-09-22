@@ -1,0 +1,57 @@
+# Hello from me! :)
+
+![](https://media.giphy.com/media/IThjAlJnD9WNO/giphy.gif)
+
+I'm Charlotte - I wanted to tell you a bit about myself and why I’m here :) I studied fine art at UAL from BA to PhD. Degree in painting - didn’t paint anything - did performance - piece de resistance - a work called Sunflower where I slit my ear with a razor blade and videoed it in tribute to Van Gogh - DO NOT TRY THIS! Masters done collaboratively. [My PhD](http://ualresearchonline.arts.ac.uk/12068/1/PHD_WITH_CORRECTIONS_FINAL.pdf) was about how the internet changed the way we think about the artist as an author. While doing the PhD I got really, really into what the internet is as a creative space. I also got pissed off at how much inequality there is in the creative digital industries…
+
+## Feminist Internet 
+As a response, I co-founded [Feminist Internet ](www.feministinternet.com), a non-profit organisation on a mission to advance internet equalities for women and other marginalised groups through creative, critical practice. Feminist Internet started as a 10 UAL project, so never think that something you do here can't take off and change your life. 
+
+## Checking in & out
+One of our rituals at Feminist Internet is the check-in and check-out. This is where we find out how everyone is doing at the start and end of our time together. I can't remember where we learned it, but it's good...
+
+## What's the story of your name
+This is an icebreaker, that helps us get to know each other better, and consider the cultures and histories we're bringing. Consider:
+
+* Where does your name (your given name, or just the name you want to go by in class) originate from? 
+* Does your name hold any special meaning for you or your family?
+* Do you have any memories or stories about your name?
+* Do you like your name? Why or why not?
+ * If it is a name you chose for yourself, why did you choose this name in particular?
+
+Take a moment to think about to jot down some thoughts about your name story, then share with 1 person, and the person will introduce your name story to the group. [Further reference ](https://sites.lsa.umich.edu/inclusive-teaching/2017/08/23/name-story/)
+
+## Write down all your questions about creativity 
+This is something that Zach Lieberman does at the start of each day at the [School for Poetic Computation ](https://sfpc.io/) Let's see what happens, and how it might shape what we look into during our time together. 
+
+## Unit Philosophy
+Let's think about the way we want to learn together throughout this unit. Some of the principles we've found useful in Feminist Internet workshops are:
+* Cooperation not competition
+* Nobody left behind
+* Constructive criticality 
+* Trust
+* Be present & listen
+Do these resonate? Do we as a group want to add more? 
+
+## Lessons for students (and teachers) 
+Let's read through this [https://medium.com/@zachlieberman/lessons-for-students-cf1acf200ee#.cee1uz3mx](article by Zach Lieberman). It's got some lovely tips in it. 
+
+![L'origin du monde painting by Gustav Courbet 1866](https://thearthistoryroom.files.wordpress.com/2016/02/image6.jpeg)
+
+![Origins of the Universe Carla Gannis 2017 - 2918](http://carlagannis.com/blog/wp-content/uploads/2019/02/origins.jpg)
+
+## Marshmalllow Challenge
+This is an activity originally created by Tom Wujec - you can check out his [Ted Talk about it. ](https://www.ted.com/talks/tom_wujec_build_a_tower) Here are [guidelines to the activity ](https://dschool.stanford.edu/resources/spaghetti-marshmallow-challenge) from D School (you can download the lesson plan from that page too)
+
+Tom's reflections/findings from the marshmallow challenge:
+
+* **Kids do better than business students** - on virtually every measure of innovation, kindergarteners create taller and more interesting structures. 
+* **Prototyping Matters** - the reason kids do better than business school students is kids spend more time playing and prototyping. They naturally start with the marshmallow and stick in the sticks. The Business School students spend a vast amount of time planning, then executing on the plan, with almost no time to fix the design once they put the marshmallow on top.  
+* **Hidden assumptions** - the assumption in this activity is often that marshmallows are light & fluffy & easily supported by the spaghetti sticks. When you actually try to build the structure, the marshmallows don’t seem so light. This shows that we need to identify assumptions in our projects – real customer needs, cost of product, duration of the service – and test them early and often. This leads to effective innovation.
+* And most importantly, design is a 'team sport' - a collectively activity that requires all the senses. 
+
+## Homework 
+* Read [this article about critical thinking ](https://zety.com/blog/critical-thinking-skills) - we'll be using it in an activity next week. 
+* BONUS! Listen to [Chips with Everything Podcast: Cybersecurity and Make Up Tutorials](https://www.theguardian.com/technology/audio/2019/jun/10/cybersecurity-and-makeup-tutorials-chips-with-everything-podcast)
+
+
