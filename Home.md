@@ -61,5 +61,9 @@ For this unit you'll be required to submit a 1000 word essay exploring the creat
 * [E-Flux](https://www.e-flux.com )
 * [Neural](http://neural.it )
 
+## Creative Computational Practitioners
+
+I've compiled a list of creative computational practitioners on this [wiki page](https://github.com/CharlotteWebb/CCIBsC_IntroducingCreativity/wiki/Creative-Computational-Practitioners)
+
 ## Homework
 Each week I'll ask you to read, watch or listen to something/s that will prepare you for the following week. Homework is not assessed, but I encourage you to do it, so you get the most out of our time together. 
