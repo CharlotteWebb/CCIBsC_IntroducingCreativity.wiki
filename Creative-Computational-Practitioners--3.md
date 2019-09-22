@@ -1,8 +1,8 @@
-Preparing for this class, I reached out on Twitter with [this question](https://twitter.com/otheragent/status/1163780157393580033) **"If u were intro'ing creative computing practitioners 2 foundation students - who'd be ur top picks? 🙏🏽👀"**
+Preparing for this class, I reached out on Twitter with [this question](https://twitter.com/otheragent/status/1163780157393580033) ** "If u were intro'ing creative computing practitioners 2 foundation students - who'd be ur top picks? 🙏🏽👀"**
 
-This list is the responses. You might pick someone from here to write about for your essay - or you might pick someone entirely different...feel free to add to the list, and enjoy! 
+The list below is the responses. You might write about someone from here for your essay - or you might pick someone entirely different...enjoy! 
 
-* Lillian F. Schwartz - www.lillian.com     
+* Lillian F. Schwartz -www.lillian.com     
 * Lauren McCarthy - http://lauren-mccarthy.com 
 * Golan Levin - http://flong.com 
 * Casey REAS - http://reas.com 
@@ -38,5 +38,20 @@ This list is the responses. You might pick someone from here to write about for 
 * Sougwen Chun - https://sougwen.com/ @sougwen
 * Lara Grant - http://lara-grant.com/ @pushreset
 * Micah Elizabeth Scott - https://scanlime.org/ @scanlime
+* Stephanie Dinkins - https://www.stephaniedinkins.com/ 
+* Vera Molnar http://veramolnar.com
+* Phoenix Perry - http://phoenixperry.com/
+* Jacob Jaoquin - https://www.instagram.com/jacobjoaquin/ 
+* Ashley Alicea - https://www.ashleyalicea.com/
+* Morehshin Allahyari -  http://www.morehshin.com/
+* Molmol Kuo - https://www.molmolk.com/
+* Salome Asaga - https://www.salome.zone/
+* Ramsey Nasser - http://nas.sr/ 
+* Joel Gethin-Lewis - https://joelgethinlewis.com/ 
 
+Also a multitude of interesting artists at..
+
+* The School for Poetic Computation - https://sfpc.io/
+* Hyphen Labs - http://www.hyphen-labs.com/
+* Transfer Gallery - http://transfergallery.com/
 
