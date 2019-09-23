@@ -54,4 +54,8 @@ Tom's reflections/findings from the marshmallow challenge:
 * Read [this article about critical thinking ](https://zety.com/blog/critical-thinking-skills) - we'll be using it in an activity next week. 
 * BONUS! Listen to [Chips with Everything Podcast: Cybersecurity and Make Up Tutorials](https://www.theguardian.com/technology/audio/2019/jun/10/cybersecurity-and-makeup-tutorials-chips-with-everything-podcast)
 
+## Questions about creativity
 
+We collected some questions about creativity, including 'What is a good idea?' and 'Who is creativity for?'
+Re: 'What is a good idea?' - [see this thread on Twitter](https://twitter.com/otheragent/status/1176171268581863427?s=20)
+There's also a section on this is one of the key texts for this unit - Essentials of Visual Communication pp. 88 - 93 :) 
