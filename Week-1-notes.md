@@ -57,5 +57,14 @@ Tom's reflections/findings from the marshmallow challenge:
 ## Questions about creativity
 
 We collected some questions about creativity, including 'What is a good idea?' and 'Who is creativity for?'
-Re: 'What is a good idea?' - [see this thread on Twitter](https://twitter.com/otheragent/status/1176171268581863427?s=20)
-There's also a section on this is one of the key texts for this unit - Essentials of Visual Communication pp. 88 - 93 :) 
+Re: **'What is a good idea?'** see
+* [this thread on Twitter](https://twitter.com/otheragent/status/1176171268581863427?s=20)
+* pp. 88 - 93 in essential reading: Essentials of Visual Communication :) 
+* Joel Gethin Lewis says: "A good idea is a question that you can only answer by doing, not thinking"
+* For me, a good idea is one that meets a meaningful human need. 
+The Pop Up Agency's article [How to choose the best idea](https://medium.com/the-pop-up-agency/how-to-choose-the-best-idea-6486a23c9b2e)
+
+Re: **Who is creativity for?** see:
+Abraham Abbi Asefaw's article [The power of understanding that everyone and everything is creative](https://medium.com/the-pop-up-agency/the-power-of-understanding-that-everyone-and-everything-is-creative-69abb18e5ad5) 
+
+ 
