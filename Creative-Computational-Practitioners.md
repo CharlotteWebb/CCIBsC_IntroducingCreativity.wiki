@@ -7,6 +7,7 @@ The list below is the responses. You might write about someone from here for you
 * Lillian F. Schwartz - www.lillian.com     
 * Lauren McCarthy - http://lauren-mccarthy.com 
 * Golan Levin - http://flong.com 
+* James Bridle - http://jamesbridle.com/
 * Casey REAS - http://reas.com 
 * Ben Fry - https://benfry.com 
 * John Maeda - https://maedastudio.com 
