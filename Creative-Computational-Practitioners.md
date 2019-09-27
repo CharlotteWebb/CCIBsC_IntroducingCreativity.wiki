@@ -2,6 +2,8 @@ Preparing for this class, I reached out on Twitter with [this question](https://
 
 The list below is the responses. You might write about someone from here for your essay - or you might pick someone entirely different...enjoy! 
 
+* Emilie Gervais - https://www.emiliegervais.com/
+* Jeremy Bailey - https://www.jeremybailey.net/
 * Lillian F. Schwartz - www.lillian.com     
 * Lauren McCarthy - http://lauren-mccarthy.com 
 * Golan Levin - http://flong.com 
@@ -54,4 +56,7 @@ Also a multitude of interesting artists at..
 * The School for Poetic Computation - https://sfpc.io/
 * Hyphen Labs - http://www.hyphen-labs.com/
 * Transfer Gallery - http://transfergallery.com/
+
+And weirdness at...
+* museumofinter.net
 
