@@ -3,8 +3,10 @@
 # Intro
 
 “Critical" can mean different things in different contexts:
+
 * Importance of something - making sure the batteries on the space craft work is critical to the mission 
-* Pointing out the negative aspects of something, ie to criticise something 
+* Pointing out the negative aspects of something
+ 
 However, critical thinking at Uni is also about not accepting what you read or hear at face value, but always questioning the information, ideas and arguments you find in your studies. It can also be understood as **thinking about thinking**
 
 Let’s start with an example - here’s James Bridle and Adam Harvey talking about Adam’s work in [New Ways of Seeing ](https://soundcloud.com/listentosteve/new-ways-of-seeing-02-machine-visions) (13:15 - 18:53)
