@@ -21,7 +21,7 @@ And let's break down how this demonstrated a critical approach:
 * Harvey **articulates the artistic challenge he faced** - to reconcile functionality and wearability. He **defines the status of the work** - he sees it as a prototype or proposal but again connects it to art history and popular culture - talking about cubist face painting. 
 * Bridle then interprets the work again, with the idea that Facebook in a camera that can read many aspects of our lives - and Harvey absorbs that idea, paraphrasing to say that Facebook is a huge psychological camera. 
 
-This is a lovely example of how critical thinking by the artist and a writer interpreting their work can be a productive feedback loop. 
+This is a lovely example of how critical thinking and practice by the artist and a writer interpreting their work can be a productive feedback loop. 
 
 ## What is critical thinking (for)?
 
