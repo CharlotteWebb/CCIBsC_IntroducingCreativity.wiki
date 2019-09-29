@@ -39,10 +39,10 @@ Critical thinkers can:
 
 It’s not about processing everyday information needed for survival - knowing to stop at a red traffic light, or how much change you should get at the supermarket. True critical thinking is higher-order thinking.
 
-It’s also about being **OPEN MINDED** - avoiding making assumptions, being influenced by personal opinion or bias. 
+It’s also about being **open minded** - avoiding making assumptions, being influenced by personal opinion or bias. 
 At Art School CT is important because you’re going to need to assess and analyse other people’s work, both in the studio, and for your essays, not based on belief but on constructive, critical feedback. 
 
-CT is also about investigating who has the power in society:
+CT is also about **investigating who has the power in society**:
 
  * Who controls society?
 * Who is making important decisions?
