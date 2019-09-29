@@ -50,7 +50,7 @@ Assignment: Write a short critical review of the artist’s work (500 - 750 word
 
 * The cultural context of their work - what does it relate to historically/in contemporary practice?
 * How would you describe the work/the artist’s process? 
-* What did you interpret the work? What did it mean to you? 
+* How did you interpret the work? What did it mean to you? 
 * How would you evaluate the work? 
 * What is the relationship of their work to your own practice? 
 
