@@ -5,7 +5,7 @@
 “Critical" can mean different things in different contexts:
 
 * Importance of something - making sure the batteries on the space craft work is critical to the mission 
-* Pointing out the negative aspects of something
+* Pointing out the negative aspects of something.
  
 However, critical thinking at Uni is also about not accepting what you read or hear at face value, but always questioning the information, ideas and arguments you find in your studies. It can also be understood as **thinking about thinking**
 
@@ -24,7 +24,7 @@ And let's break down how this demonstrated a critical approach:
 
 There are many definitions of critical thinking. For example:
 * “Making sure you have good reasons for your beliefs” - Dr. Geoff Pynn, Assistant Professor, Northern Illinois University
-* “The process of independently analyzing, synthesizing, and evaluating information as a guide to behavior and beliefs.” Richard Nordquist 2019
+* “The process of independently analyzing, synthesizing, and evaluating information as a guide to behaviour and beliefs.” Richard Nordquist 2019
 * “Reasonable, reflective, responsible, and skillful thinking that is focused on deciding what to believe or do”  Steven D. Schafersman January, 1991 
 
 What these have in common is the idea that skillful thinking supports **beliefs** and **behaviours**. 
