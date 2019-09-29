@@ -16,10 +16,12 @@ And let's break down how this demonstrated a critical approach:
 
 * Harvey sets the discipline of photography in a **historical context**, looking at NY in 2000s and the rise of digital publishing - he **situates his practice in a field**, and then talks about how he sees photographers as surveillance artists.
 * Bridle articulates Harvey’s understanding that the ability of software to mine information is transforming what photography is and what images mean today. This **conceptually frames his practice**. 
-* Harvey responded to the conditions of the time with CV dazzle. 
-* Bridle sets CV dazzle in historical context again - by talking about warships that were patterned to confuse enemies. He connects those boats to people’s faces. He uses descriptive language here (this is OK in your writing - as long as it’s not all like that). 
-* Harvey **articulates the challenge he faced** - to reconcile functionality and wearability. He describes it as a prototype or proposal but again connects it to art history - talking about cubism. 
-* Bridle then interprets the work again, with the idea that Facebook in a camera that can read many aspects of our lives - and Harvey absorbs that idea. Facebook is a huge psychological camera. 
+* Harvey **responded to the conditions of the time** with CV dazzle. 
+* Bridle sets CV dazzle in historical context again - by talking about warships that were patterned to confuse enemies. He **connects the historical to the contemporary** - faces are the boats of today. He uses descriptive language here (this is OK in your writing - as long as it’s not all like that). 
+* Harvey **articulates the artistic challenge he faced** - to reconcile functionality and wearability. He **defines the status of the work** - he sees it as a prototype or proposal but again connects it to art history and popular culture - talking about cubist face painting. 
+* Bridle then interprets the work again, with the idea that Facebook in a camera that can read many aspects of our lives - and Harvey absorbs that idea, paraphrasing to say that Facebook is a huge psychological camera. 
+
+This is a lovely example of how critical thinking by the artist and a writer interpreting their work can be a productive feedback loop. 
 
 ## What is critical thinking (for)?
 
