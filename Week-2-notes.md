@@ -71,7 +71,9 @@ Present 3 - 5 slides max, to include:
 
 ## Conor Rigby guest presentation <3
 
-Discussion followed & we also looked at:
+More information about Conor's work at www.conorrigby.com
+
+Discussion followed & we ran out of time to look at...
 
 [Austin's butterfly](https://vimeo.com/38247060) which shows the power of constructive feedback...
 
