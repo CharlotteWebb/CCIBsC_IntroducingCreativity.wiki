@@ -11,9 +11,10 @@ Guest lecturer: Conor Rigby.
 Core reading:
 Study Skills Handbook, Cottrell, S. (2008) - pp. 253 - 266
 
-## Week 3 - Semiotics and culture
-Seminar: Theories of signs - what they are and why they matter  
-Workshop: Inclusive approaches to making meaning - guest lecturers, Vikki Hill and Joel 
+## Week 3 - Navigating Semiotics, Stereotypes, and Bias 
+How understanding the ways cultural meanings are created you can identify bias and stereotypes in society and in creative practice. 
+
+Guest lecturer - Joel Simpson, visiting practitioner and project assistant on [UAL Creative Mindsets](https://ualcreativemindsets.myblog.arts.ac.uk/growth-mindset/) 
 
 Core reading:
 This Means This, This Means That: A User’s Guide to Semiotic, Hall (2012) pp. 5 - 18
