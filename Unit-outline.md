@@ -38,8 +38,8 @@ Verbalising the Visual: Translating Art and Design into Words - pp. 53-64
 Extra reading: 
 What was modernism?, V&A PDF https://www.vam.ac.uk/articles/what-was-modernism
 
-## Week 5 - Writing workshop 
-A writing workshop exploring approaches to writing about your own and others’ practices. Guest lecturer tbc
+## Week 5 - Mash-ups, memes, museums of the internet
+Seminar: Mash ups and memes - Guest Lecturer (tbc)
 
 Core reading: 
 Study Skills Handbook pp. 267 - 269
@@ -58,9 +58,8 @@ Assignment: Write a short critical review of the artist’s work (500 - 750 word
 Core reading
 Verbalising the Visual: Translating Art and Design into Words pp.189 - 193
 
-## Week 7 - Mash-ups, memes, museums of the internet
-Seminar: Mash ups and memes - Guest Lecturer - Adrian A (tbc)
-
+## Week 7 - Writing workshop 
+A writing workshop exploring approaches to writing about your own and others’ practices. Guest lecturer tbc
 This week we’ll look at your essay assignment.
 
 ## Week 8 - (New) ways of seeing - Berger to Bridle and a few things in between
