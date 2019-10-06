@@ -16,6 +16,8 @@ Hall's definition of semiotics states that it is "about the tools, processes, st
 
 So, why are we talking about this? Because semiotics analysis is fundamental concept/tool that most artists and designers are required to be familiar with. You’re in the business of making and interpreting meaning, so it’s good to have a theoretical grounding on how meaning is made, and how it is read and understood.
 
+This does not mean semiotics is not subject to critique - it is! It has been criticised for being imperialistic because it claims that literally anything can be read as a sign. This critique “centres around the fact that the meanings of objects cannot simply be read using linguistic structures without understanding how the objects themselves are produced, distributed, shared and consumed in society” - Prasad Boradkar, Designing Things, 2010) 
+
 Perhaps more importantly, the ability to decode messages around you is very empowering. It helps us see what’s problematic about media culture, such as when it promotes racist, sexist, or other kinds of stereotypes. Semiotics give you the tools break media culture down, analysing how signs are constructed, and how they mean things in the world.   If you’re trying to construct a sign of any kind, semiotics can help you avoid inefficiencies at best and harmful stereotyping and bias at worst.
 
 Later we’re going to apply semiotic analysis to the #knifefree campaign by the Home Office, which was very problematic because of the way it stereotyped people - and hopefully that will give you a concrete sense of how important these skills are. 
