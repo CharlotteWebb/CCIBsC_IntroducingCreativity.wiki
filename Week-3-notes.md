@@ -6,7 +6,7 @@ This week's session is about how understanding the ways cultural meanings are cr
 
 ## Introduction to semiotics - Charlotte & Joel 
 
-![sailor staring out gif](https://giphy.com/gifs/lidl-voyages-what-sailor-l0IsHk3vqLsJkxBKM)
+![](http://gph.is/2fjRZV4)
 
 You are all semionauts! You already do semiotic analysis everyday without realising it :) What we want to today gain is a language to be aware of what you’re doing and get better at it.  This portmanteau combines the Greek "Semiotikos", meaning observant of signs with "Naut" as in "astronaut or aeronaut". So a semionaut is a kind of navigator of signs. To be a really good navigator you need to understand the idea of semiotics, and look out for signs and start studying them.
 
