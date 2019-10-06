@@ -8,25 +8,25 @@ This week's session is about how understanding the ways cultural meanings are cr
 
 ![sailor staring out gif](https://media.giphy.com/media/l0IsHk3vqLsJkxBKM/giphy.gif)
 
-You are all semionauts! You already do semiotic analysis everyday without realising it :) What we want to today gain is a language to be aware of what you’re doing and get better at it.  This portmanteau combines the Greek "Semiotikos", meaning observant of signs with "Naut" as in "astronaut or aeronaut". So a semionaut is a kind of navigator of signs. To be a really good navigator you need to understand the idea of semiotics, and look out for signs and start studying them.
+You are all semionauts! You already do semiotic analysis everyday without realising it :) What we want to today is gain language to be aware of and describe what you’re doing - and get better at it.  The portmanteau 'semionaut' combines the Greek "Semiotikos", meaning "observant of signs" with "Naut" meaning traveller, or navigator - as in "astronaut or aeronaut". So a semionaut is a kind of navigator of signs. To be an effective navigator you need to understand the principles of semiotics, look out for signs and start studying them.
 
-Signs can be Gestures, Facial expressions, Speech disorders, Slogans, Graffiti, Road signs, Adverts, Medical symptoms, Marketing, Music, Body language, Drawings, Paintings, Photography (As you should have read in This Means This, This Means That, Hall 2012)
+Signs can be gestures, facial expressions, speech disorders, slogans, graffiti, road signs, adverts, medical symptoms, marketing, music, body language, drawings, paintings, photography (as you should have read in This Means This, This Means That, Hall 2012)
 
-Hall's definition of semiotics is that is is "about the tools, processes, structures and contexts that human beings have for creating, interpreting and understanding meaning in a variety of ways”   (Sean Hall, 2012 )
+Hall's definition of semiotics states that it is "about the tools, processes, structures and contexts that human beings have for creating, interpreting and understanding meaning in a variety of ways”   (Sean Hall, 2012 )
 
 So, why are we talking about this? Because semiotics analysis is fundamental concept/tool that most artists and designers are required to be familiar with. You’re in the business of making and interpreting meaning, so it’s good to have a theoretical grounding on how meaning is made, and how it is read and understood.
 
-Perhaps more importantly, the ability to decode messages around you is very empowering. It helps us see what’s wrong & right w media culture and when/why it may be racist, sexist, or promote stereotypes for example. Semiotics give you the tools break things down.   If you’re trying to construct a message of any kind, understanding meaning, context and signification helps you avoid inefficiencies at best and harmful stereotyping and bias at worst.
+Perhaps more importantly, the ability to decode messages around you is very empowering. It helps us see what’s problematic about media culture, such as when it promotes racist, sexist, or other kinds of stereotypes. Semiotics give you the tools break media culture down, analysing how signs are constructed, and how they mean things in the world.   If you’re trying to construct a sign of any kind, semiotics can help you avoid inefficiencies at best and harmful stereotyping and bias at worst.
 
 Later we’re going to apply semiotic analysis to the #knifefree campaign by the Home Office, which was very problematic because of the way it stereotyped people - and hopefully that will give you a concrete sense of how important these skills are. 
 
-It may feel like a dry theoretical term, but there is a certain currency to it - semiotics is being used in design field today. For example, [Sign Salad](https://signsalad.com/) call themselves a Semiotics and Cultural Insight Agency - they have clients including Tesco, American Express, BBC, Unilever and Chanel…
+It may feel like a dry theoretical term, but there is a certain currency to it - semiotics is being used in the design field today. For example, [Sign Salad](https://signsalad.com/) call themselves a Semiotics and Cultural Insight Agency - they have clients including Tesco, American Express, BBC, Unilever and Chanel…
 
 Be aware that semiotic tools are deployed heavily by marketers. From a commercial perspective, semiotics matter because people shop for meaning - they buy stuff because of what it means to them and what it represents - how it constructs their identities. See 'Marketing Semiotics' by Laura Oswald.
 
 Key figures in semiotic theory: Ferdinand de Saussure (1875 - 1913), Charles Peirce (1839 – 1914), Roland Barthes (1915 – 1980), Umberto Eco (1932 – 2016). These all made major contributions to semiotic theories - we’re not going to into depth for all of them, but be aware that they’re key figures. 
 
-In semiotic analysis, the thing being analysed is referred to as a text. ANY cultural product can be analysed through semiotics - Like an Evian ad, a Nike t-shirt, a coffee cup, a haircut, a scene from a movie, a graphic novel, and so on. 
+In semiotic analysis, the thing being analysed is referred to as a 'text'. ANY cultural product can be analysed through semiotics - an Evian advert, a Nike t-shirt, a coffee cup, a haircut, a scene from a movie, a graphic novel, and so on. 
 
 Rachel Dobbs talks about how we might read a meal as a text in [this video introduction to semiotics](https://vimeo.com/50593830)… She refers to ‘Berger’ - the author of a book called Media Analysis Techniques, 2011, not John Berger, author of ‘Ways of Seeing’, which is also on your reading list.
 
@@ -40,11 +40,11 @@ There are lots of key terms in semiotics (This Means This, This Means That takes
 * Symbol
 
 ### Sign, Signifier, Signified
-Ferdinand Saussure was Swiss Linguist (1875 - 1913), who introduced the field of semiology in 1915 or so to study what he referred to as the “life of signs in society”. Saussure said signs are made up of a signifier and the signified. Take an apple, for example. The apple itself is the sign. The word/sound/image of an apple is the signifier. And the mental concept or concepts that are associated with ‘apple’ are the signified. 
+Ferdinand Saussure was a Swiss Linguist (1875 - 1913), who introduced the field of semiology in 1915 or so to study what he referred to as the “life of signs in society”. Saussure said signs are made up of a signifier and the signified. Take an apple, for example. The apple itself is the sign. The word/sound/image of an apple is the signifier. And the mental concept or concepts that are associated with ‘apple’ are the signified - for example 'apple' might signify 'healthy', 'teacher's pet', 'computers', or 'temptation'. 
 
-For Saussure, the relationship between signifier and signified is arbitrary. There’s no fundamental reason why the word 'apple' relates to the concept of an apple apart from in the way we’ve learned it. This implies that there are codes that we pick up that help us interpret the signs we see in the world.  
+For Saussure, the relationship between signifier and signified is arbitrary. There’s no fundamental reason why the word 'apple' relates to the concept of an apple apart from in the way we’ve learned it. This implies that there are codes that we pick up that help us interpret the signs we see in the world (you'd have to know the story of the Garden of Eden to know the apple signifies temptation, for example). 
 
-These codes can change, so we have to be on our toes - for example what is signified by pale skin has changed historically. For the ancient Greeks and Romans a pale complexion was deemed the most desirable - Paleness was seen as a marker of beauty but also, for some, an indication of character/moral virtue. By the 1960s tanning began to be associated with athletics and leisure time. People who were tanned were no longer seen as the working classes, but rather people with time to kill. Skin tone has consistently been seen as a marker of wealth/beauty/status, but which skins tone symbolises what exactly has shifted. 
+These codes can change, so we have to be on our toes - for example what is signified by pale skin has changed historically. For the ancient Greeks and Romans, a pale complexion was deemed the most desirable - paleness was seen as a marker of beauty but also, for some, as an indication of character/moral virtue. By the 1960s tanning began to be associated with athletics and leisure time. People who were tanned were no longer seen as the working classes, but rather people with time to kill. Skin tone has consistently been seen as a marker of wealth/beauty/status, but which skins tone symbolises what exactly has shifted. 
 
 Consider the universal symbol for women; Historically it was used as the astrological symbol for Venus. It has also been used to denote copper (alchemists associated copper with the planet); It is frequently used to signify the Women’s Liberation Movement; It has also been used by various advertisers to sell products to women. Thus, the historical and cultural context plays an important role in the interpretation of any given symbol.
 
@@ -70,6 +70,5 @@ Edinburgh Dictionary of Modernism (Online Resource).
 
 WATCH 
 
-[Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World](https://www.youtube.com/watch?v=RSLrceN9yzI) (C4 UK, 1995)
-https://www.youtube.com/watch?v=RSLrceN9yzI
+[Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World](https://www.youtube.com/watch?v=RSLrceN9yzI) (C4 UK, 1995) - in particular watch out for the metaphors used to characterise society. 
 
