@@ -38,14 +38,15 @@ Verbalising the Visual: Translating Art and Design into Words - pp. 53-64
 Extra reading: 
 What was modernism?, V&A PDF https://www.vam.ac.uk/articles/what-was-modernism
 
-## Week 5 - Mash-ups, memes, museums of the internet
-Seminar: Mash ups and memes - Guest Lecturer (tbc)
+## Week 5 - Possible Postmodernisms... 
+Seminar: Possible Postmodernisms 
+Assignment - coming soon!
+Guest lecturer - Conor Rigby 
 
 Core reading: 
-Study Skills Handbook pp. 267 - 269
+Study Skills Handbook pp. 267 - 269 
 
-## Week 6 - Studio Visit 
-Studio visit details TBC.
+## Week 6 - Studio Visit/Visiting artist 
  
 Assignment: Write a short critical review of the artist’s work (500 - 750 words). It can include written and visual elements. Consider: 
 
