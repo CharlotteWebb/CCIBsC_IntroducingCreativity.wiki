@@ -21,5 +21,5 @@ Explore the museum, and find an object/artefact that embodies a modernist princi
 Share your object with the group and consider how you it could be/has been remade for today. 
 
 ## Home work for week 5:
-Read the Introduction to Postmodernism, a Very Short Introduction, Christopher Butler, 2002
-Watch Catfish, 2010 http://watchdocumentaries.com/catfish/
+Read the introduction to Postmodernism, a Very Short Introduction, Christopher Butler, 2002
+Watch [Catfish](http://watchdocumentaries.com/catfish/), Henry Joost & Ariel Schulman2010 
