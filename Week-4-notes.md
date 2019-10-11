@@ -22,4 +22,4 @@ Share your object with the group and consider how you it could be/has been remad
 
 ## Home work for week 5:
 Read the introduction to Postmodernism, a Very Short Introduction, Christopher Butler, 2002
-Watch [Catfish](http://watchdocumentaries.com/catfish/), Henry Joost & Ariel Schulman2010 
+Watch [Catfish](http://watchdocumentaries.com/catfish/), Henry Joost & Ariel Schulman, 2010 
