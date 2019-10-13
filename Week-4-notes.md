@@ -4,7 +4,7 @@ This week we're visiting the V&A to explore the concept of Modernism.
 
 * 10:00 - 10:15 Meet & outside meditation
 * 10:15 - 10:35 Discuss readings & documentary 
-* 10:35 - 10:45 Brief intro to Modernism 
+* 10:35 - 10:45 Metaphors of Modernism 
 * 10:45 - 11:45 Assignment 
 * 11:45 - 12:45 Presentations & discussion 
 * 12:45 - 13:30 Discussions
