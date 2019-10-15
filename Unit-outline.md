@@ -63,7 +63,7 @@ Verbalising the Visual: Translating Art and Design into Words pp.189 - 193
 A writing workshop exploring approaches to writing about your own and others’ practices. Guest lecturer tbc
 This week we’ll look at your essay assignment.
 
-## Week 8 - (New) ways of seeing - Berger to Bridle and a few things in between
+## Week 8 - 11 November (New) ways of seeing - Berger to Bridle and a few things in between
 Seminar: (New) ways of seeing - Berger to Bridle and a few things in between 
 
 Essay tutorials
@@ -72,12 +72,12 @@ Core reading
 Berger, J. (2008) Ways of seeing. London: Penguin Books & video recording DVD BBC.
 http://jamesbridle.com/works/new-ways-of-seeing
 
-## Week 9 - 11 November - Emotional machines
+## Week 9 - 18 November - Emotional machines
 Seminar: Emotional Machines - Charlotte & Joel Gethin Lewis
 Joint session with Diploma students. 
 
-## Week 10 - 18 November - Authorship and agency in generative computational practices
+## Week 10 - 25 November - Authorship and agency in generative computational practices
 Seminar: Authorship and agency in generative computational practices
 
-## Week 11 - 25 November - Open essay tutorials and writing time
+## Week 11 - 2 December - Open essay tutorials and writing time
 Individual tutorials with the instructor, addressing student's specific issues.
