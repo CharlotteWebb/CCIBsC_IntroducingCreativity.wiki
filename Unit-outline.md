@@ -46,15 +46,11 @@ Guest lecturer - Conor Rigby
 Core reading: 
 Study Skills Handbook pp. 267 - 269 
 
-## Week 6 - 28 October - Studio Visit/Visiting artist 
- 
-Assignment: Write a short critical review of the artist’s work (500 - 750 words). It can include written and visual elements. Consider: 
+## Week 6 - 28 October - Rachel Clancy visiting artist
 
-* The cultural context of their work - what does it relate to historically/in contemporary practice?
-* How would you describe the work/the artist’s process? 
-* How did you interpret the work? What did it mean to you? 
-* How would you evaluate the work? 
-* What is the relationship of their work to your own practice? 
+[Rachel Clancy](http://clancy4u.co.uk/ ) will be giving a talk about her practice as an artist and games designer. 
+ 
+Assignment tbc. 
 
 Core reading
 Verbalising the Visual: Translating Art and Design into Words pp.189 - 193
