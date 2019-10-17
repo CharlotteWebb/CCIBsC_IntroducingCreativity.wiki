@@ -65,7 +65,7 @@ Core reading
 Berger, J. (2008) Ways of seeing. London: Penguin Books & video recording DVD BBC.
 http://jamesbridle.com/works/new-ways-of-seeing
 
-## Week 9 - 18 November - Designing an Ecological Alexa part 2
+## Week 9 - 18 November - Designing an Ecological Alexa
 Workshop with Conor Rigby and Tarryn Williams
 
 ## Week 10 - 25 November - Uncanny Valley and image realness
