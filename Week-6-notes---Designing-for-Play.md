@@ -19,4 +19,4 @@ Inspiration to read before the session:
 * Season 2 Episode 1 of Abstract with Cas Holman (if u have Netflix) 
 
 
-Link to Clancy's Slides: https://docs.google.com/presentation/d/1DFuFfNzPVCRGjN45ZAzLzctIifDNvYg9ZSnRtrMdVM4/edit?usp=sharing
+Link to [Clancy's Slides](https://docs.google.com/presentation/d/1DFuFfNzPVCRGjN45ZAzLzctIifDNvYg9ZSnRtrMdVM4/edit?usp=sharing)
