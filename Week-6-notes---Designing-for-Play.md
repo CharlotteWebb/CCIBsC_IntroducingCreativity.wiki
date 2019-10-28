@@ -17,3 +17,6 @@ Inspiration to read before the session:
 * [Six To Start & Naomi Alderman’s Zombies, Run!](https://zombiesrungame.com/)
 * [Studio Moniker’s Painted Earth](https://studiomoniker.com/projects/painted-earth)
 * Season 2 Episode 1 of Abstract with Cas Holman (if u have Netflix) 
+
+
+Link to Clancy's Slides: https://docs.google.com/presentation/d/1DFuFfNzPVCRGjN45ZAzLzctIifDNvYg9ZSnRtrMdVM4/edit?usp=sharing
