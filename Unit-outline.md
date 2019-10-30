@@ -56,8 +56,7 @@ Core reading
 Verbalising the Visual: Translating Art and Design into Words pp.189 - 193
 
 ## Week 7 - 4 November - Writing workshop 
-A writing workshop exploring approaches to writing about your own and others’ practices. Guest lecturer tbc
-This week we’ll look at your essay assignment.
+A writing workshop exploring approaches to writing about your own and others’ practices. Guest lecturer Marsha Bradfield. This week we’ll look at your essay assignment.
 
 ## Week 8 - 11 November - (New) ways of seeing - Berger to Bridle and a few things in between
 
