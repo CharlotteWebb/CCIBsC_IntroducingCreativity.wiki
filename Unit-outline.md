@@ -58,11 +58,11 @@ Verbalising the Visual: Translating Art and Design into Words pp.189 - 193
 ## Week 7 - 4 November - Writing workshop 
 A writing workshop exploring approaches to writing about your own and others’ practices. Guest lecturer Marsha Bradfield. This week we’ll look at your essay assignment.
 
-## Week 8 - 11 November - (New) ways of seeing - Berger to Bridle and a few things in between
+## Week 8 - 11 November - Studio visit - Normally 
 
-Core reading
-Berger, J. (2008) Ways of seeing. London: Penguin Books & video recording DVD BBC.
-http://jamesbridle.com/works/new-ways-of-seeing
+We will be visiting Normally, a data driven design agency. 
+Following this we will hear presentations on computational practitioners of your choice. 
+Reading: Clarke, M. (2007) Verbalising the Visual, Chapter 4 - Studio talk. 
 
 ## Week 9 - 18 November - Designing an Ecological Alexa
 Workshop with Conor Rigby and Tarryn Williams
