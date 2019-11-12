@@ -67,8 +67,8 @@ Reading: Clarke, M. (2007) Verbalising the Visual, Chapter 4 - Studio talk.
 ## Week 9 - 18 November - Designing an Ecological Alexa
 Workshop with Conor Rigby and Tarryn Williams
 
-## Week 10 - 25 November - Uncanny Valley and image realness
-Seminar & assignment
-
-## Week 11 - 2 December - Open essay tutorials and writing time
+## Week 10 - 25 November - Open essay tutorials and writing time
 Individual tutorials with the instructor, addressing student's specific issues.
+
+## Week 10 - 2 December - Identity Politics
+Seminar & assignment, Guest lecturer, Conor Rigby. 
