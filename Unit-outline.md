@@ -70,5 +70,5 @@ Workshop with Conor Rigby and Tarryn Williams
 ## Week 10 - 25 November - Open essay tutorials and writing time
 Individual tutorials with the instructor, addressing student's specific issues.
 
-## Week 10 - 2 December - Identity Politics
+## Week 11 - 2 December - Identity Politics
 Seminar & assignment, Guest lecturer, Conor Rigby. 
