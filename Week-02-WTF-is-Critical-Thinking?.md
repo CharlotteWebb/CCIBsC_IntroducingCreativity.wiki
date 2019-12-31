@@ -18,8 +18,7 @@ Conclusions
 
 Reading:
 
-Fuchs, C. (2014) Social Media: A Critical Introduction. London: Sage. 
-
-Tomaszewski, M. (2019) Critical Thinking Skills: Definition, Examples & How to Improve Available at: https://zety.com/blog/critical-thinking-skills (Accessed 13 September 2019)
+* Fuchs, C. (2014) Social Media: A Critical Introduction. London: Sage. 
+* Tomaszewski, M. (2019) Critical Thinking Skills: Definition, Examples & How to Improve Available at: https://zety.com/blog/critical-thinking-skills (Accessed 13 September 2019)
 
 **slides on Moodle**
