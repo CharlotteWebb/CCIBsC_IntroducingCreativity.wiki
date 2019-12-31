@@ -18,4 +18,4 @@ Share your object with the group and consider how you it could be/has been remad
 * V&A (2019) What was Modernism. Available at: https://www.vam.ac.uk/articles/what-was-modernism (Accessed 18 September 2019) 
 * Saunders, F. S. (1995) Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World: London Channel 4. Available at: https://www.youtube.com/watch?v=RSLrceN9yzI
 
-**Slides available on Moodle :) **
+**Slides available on Moodle :)**
