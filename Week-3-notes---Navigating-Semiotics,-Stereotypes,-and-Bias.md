@@ -15,4 +15,4 @@ Consider the criticisms of the Chicken Boxes, the kinds of stereotypes and ideas
 * Hall, S. (2007). This means this, this means that: a user’s guide to semiotics. Laurence King Pub. Ltd pp. 5 - 18 
 * Boradkar, P. (2010) Designing things: A critical introduction to the culture of objects. Oxford: Berg Publishers pp. 212 - 214 (the whole of chapter 8 is useful)
 
-**Slides available on Moodle :) **
+**Slides available on Moodle :)**
