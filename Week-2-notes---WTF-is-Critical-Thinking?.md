@@ -1,5 +1,27 @@
 # WTF is Critical Thinking?
 
+This session is about exploring the value of critical thinking in your creative practice, and looking at methods for thinking critically. 
+
+In session assignment:
+
+Instagram Challenge
+In pairs or individually, critically address the question 'What is the impact of Instagram on Wellbeing?'
+
+Present 3 - 5 slides max, to include:
+
+Introduction
+Data & analysis (stats/images/case study)
+Assumptions and biases
+Conclusions
+
+Reading:
+
+Fuchs, C. (2014) Social Media: A Critical Introduction. London: Sage. 
+
+Tomaszewski, M. (2019) Critical Thinking Skills: Definition, Examples & How to Improve Available at: https://zety.com/blog/critical-thinking-skills (Accessed 13 September 2019)
+
+# LECTURE NOTES
+
 # Intro
 
 “Critical" can mean different things in different contexts:
@@ -7,7 +29,6 @@
 * Importance of something - making sure the batteries on the space craft work is critical to the mission 
 * Pointing out the negative aspects of something.
  
-
 However, critical thinking at Uni is also about not accepting what you read or hear at face value, but always questioning the information, ideas and arguments you find in your studies. It can also be understood as **thinking about thinking**
 
 Let’s start with an example - here’s James Bridle and Adam Harvey talking about Adam’s work in [New Ways of Seeing ](https://soundcloud.com/listentosteve/new-ways-of-seeing-02-machine-visions) (13:15 - 18:53)
@@ -80,10 +101,3 @@ Discussion followed & we ran out of time to look at...
 [Video about a sculptor ](https://medium.com/the-pop-up-agency/every-creative-process-needs-feedback-e9cf69e75b41) whose bust of Ronaldo was the subject of a global viral slamming (Thanks to Maks Kahlled from Pop Up Agency for blogging about this)...
 
 [Bauhaus Rules ](https://www.dailymotion.com/video/x7ibvyp) - a documentary that gives a flavour of art school crits in action
-
-## Homework 
-
-This Means This, This Means That: A User’s Guide to Semiotic, Hall (2012) pp. 5 - 18
-Designing Things: A critical introduction to the Culture of Objects - pp. 212 - 214 (the whole of chapter 8 is useful)
-PDFs in slack 
-
