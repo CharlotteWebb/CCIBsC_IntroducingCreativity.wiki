@@ -1,6 +1,6 @@
 # Designing for Play with Rachel Clancy 
 
-![](https://media.giphy.com/media/oX8If9RqTm5fa/giphy.gif)
+![irl tetris](https://media.giphy.com/media/4RQHeB61YyNQk/giphy.gif)
 
 This week Game Designer Rachel Clancy will present her practice and set an assignment about playable experience. Check out Clancy's [work on her website](http://clancy4u.co.uk/)
 
