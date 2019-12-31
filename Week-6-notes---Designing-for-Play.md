@@ -1,6 +1,8 @@
-# Designing for Play - guest lecturer, Rachel Clancy 
+# Designing for Play with Rachel Clancy 
 
-Check out Clancy's [work on her website](http://clancy4u.co.uk/)
+![Real life tetris gif](https://media.giphy.com/media/12qTkbDpo0XTy/giphy.gif)
+
+This week Game Designer Rachel Clancy will present her practice and set an assignment about playable experience. Check out Clancy's [work on her website](http://clancy4u.co.uk/)
 
 Inspiration to read before the session:
 
