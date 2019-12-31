@@ -1,6 +1,6 @@
 This week we will visit the V&A to explore Modernism
 
-![Modernist building gif](https://gph.is/2y9OYjQ)
+![](https://media.giphy.com/media/1Y7DF4N1bVgq47TOKg/giphy.gif)
 
 ### In session assignment:
 
