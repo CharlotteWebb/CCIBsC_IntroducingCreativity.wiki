@@ -1,6 +1,8 @@
-This week we will visit the V&A to explore Modernism. 
+This week we will visit the V&A to explore Modernism
 
-In session assignment:
+![Modernist building gif](https://gph.is/2y9OYjQ)
+
+### In session assignment:
 
 Explore the museum, and find an object/artefact that embodies a modernist principle
 
@@ -10,8 +12,10 @@ Mechanisation can solve the problems of contemporary society
 The task of art is 'not to adorn life but to organise it'
 Share your object with the group and consider how you it could be/has been remade for today.
 
-Reading/watching:
+### Reading/watching:
 
-Edinburgh Dictionary of Modernism (Online Resource) - available through UAL Library
-V&A (2019) What was Modernism. Available at: https://www.vam.ac.uk/articles/what-was-modernism (Accessed 18 September 2019) 
-Saunders, F. S. (1995) Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World: London Channel 4. Available at: https://www.youtube.com/watch?v=RSLrceN9yzI
+* Edinburgh Dictionary of Modernism (Online Resource) - available through UAL Library
+* V&A (2019) What was Modernism. Available at: https://www.vam.ac.uk/articles/what-was-modernism (Accessed 18 September 2019) 
+* Saunders, F. S. (1995) Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World: London Channel 4. Available at: https://www.youtube.com/watch?v=RSLrceN9yzI
+
+**Slides available on Moodle :) **
