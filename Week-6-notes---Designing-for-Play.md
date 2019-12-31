@@ -1,6 +1,7 @@
 # Designing for Play with Rachel Clancy 
 
-!(https://media.giphy.com/media/12qTkbDpo0XTy/giphy.gif)
+
+![](https://media.giphy.com/media/12qTkbDpo0XTy/giphy.gif)
 
 This week Game Designer Rachel Clancy will present her practice and set an assignment about playable experience. Check out Clancy's [work on her website](http://clancy4u.co.uk/)
 
