@@ -8,7 +8,7 @@ Lecture slides, wiki, notes and examples from the Introducing Creativity Unit of
 
 * Lecturer: [Dr Charlotte Webb](https://twitter.com/otheragent)
 * Location: [Creative Computing Institute](https://www.arts.ac.uk/creative-computing-institute), Camberwell, 5th Floor Block B
-* Weekly times: Every Monday 09:30 - 13:30
+* Weekly times: Mondays 09:30 - 13:30
 * [All term dates](https://www.arts.ac.uk/students/term-dates)
 * Contact me via the UAL Creative Computing Institute Slack
 * Check this wiki for all homework, reading lists and other resources - let's co-create as we go along :) 
@@ -29,7 +29,7 @@ By the end of the unit, you will be able to
 
 ## Assessment
 
-For this unit you'll be required to submit a 1000 word essay exploring the creative practice and process of a particular computational practitioner
+For this unit you'll be required to submit a 2000 word essay exploring the creative practice and process of a particular computational practitioner
 
 ## Key dates
 
