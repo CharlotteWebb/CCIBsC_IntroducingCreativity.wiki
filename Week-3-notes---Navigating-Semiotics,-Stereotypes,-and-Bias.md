@@ -1,8 +1,20 @@
 # Navigating Semiotics, Stereotypes, and Bias 
 
-This week's session is about how understanding the ways cultural meanings are created, you can identify bias and stereotypes in society and in creative practice. Guest lecturer - Joel Simpson, visiting practitioner and project assistant on UAL’s [Creative Mindsets](https://ualcreativemindsets.myblog.arts.ac.uk/growth-mindset/)
+This week's session is about how understanding the ways cultural meanings are created, and how you can identify bias and stereotypes in society and in creative practice. Guest lecturer - Joel Simpson, visiting practitioner and project assistant on UAL’s Creative Mindsets
 
-## Introduction to UAL Creative Mindsets - Joel 
+In session assignment:
+
+Re-design the ‘Knife-Free’ Campaign or Design a response to the Government chicken boxes
+
+Consider the criticisms of the Chicken Boxes, the kinds of stereotypes and ideas that they reproduce. Can you subvert/utilise the ‘icon/index/symbol’ in your design? Try and incorporate at least one of the de-biasing strategies in the campaign that you design.
+
+Reading:
+
+Hall, S. (2007). This means this, this means that: a user’s guide to semiotics. Laurence King Pub. Ltd pp. 5 - 18 
+
+Boradkar, P. (2010) Designing things: A critical introduction to the culture of objects. Oxford: Berg Publishers pp. 212 - 214 (the whole of chapter 8 is useful)
+
+## LECTURE NOTES
 
 ## Introduction to semiotics - Charlotte & Joel 
 
@@ -52,25 +64,4 @@ Consider the universal symbol for women; Historically it was used as the astrolo
 
 **At this point we worked through the Sign/signifier/signified/icon/index/symbol pages of TMTTMT (Hall 2012) 
 
-## De-biasing design workshop & assignment 1-Hour Activity:
-
-Re-design the ‘Knife-Free’ Campaign OR Design a response to the Government chicken boxes.
-
-* Consider the criticisms of the Chicken Boxes, the kinds of stereotypes and ideas that they reproduce. 
-* Can you subvert/utilise the ‘icon/index/symbol’ in your design?
-* Try and incorporate at least one of the de-biasing strategies in the campaign that you design.
-
-What de-biasing strategy/semiotic term will you explore as a design principle, and why https://padlet.com/attainment/CCIbias
-
-## Homework
-READ
-Edinburgh Dictionary of Modernism (Online Resource). 
-* Read the Introduction + Global Modernisms + 1 other term of your choice. 
-* Come to next week’s session prepared to discuss the readings and share your thoughts on the term you picked. 
-
-[What Was Modernism PDF](https://www.vam.ac.uk/articles/what-was-modernism) - 5 min read! 
-
-WATCH 
-
-[Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World](https://www.youtube.com/watch?v=RSLrceN9yzI) (C4 UK, 1995) - in particular watch out for the metaphors used to characterise society. 
 
