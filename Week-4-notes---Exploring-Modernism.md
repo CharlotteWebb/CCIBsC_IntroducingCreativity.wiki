@@ -1,25 +1,17 @@
-This week we're visiting the V&A to explore the concept of Modernism.
+This week we will visit the V&A to explore Modernism. 
 
-## Agenda
+In session assignment:
 
-* 10:00 - 10:15 Meet & outside meditation
-* 10:15 - 10:35 Discuss readings & documentary 
-* 10:35 - 10:45 Metaphors of Modernism 
-* 10:45 - 11:45 Assignment 
-* 11:45 - 12:45 Presentations & discussion 
-* 12:45 - 13:30 Discussions
+Explore the museum, and find an object/artefact that embodies a modernist principle
 
-## Assignment:
+Art and design can heal the human condition
+Architecture can address economic inequality
+Mechanisation can solve the problems of contemporary society
+The task of art is 'not to adorn life but to organise it'
+Share your object with the group and consider how you it could be/has been remade for today.
 
-Explore the museum, and find an object/artefact that embodies a modernist principle:
+Reading/watching:
 
-* Art and design can heal the human condition
-* Architecture can address economic inequality
-* Mechanisation can solve the problems of contemporary society
-* The task of art is 'not to adorn life but to organise it'
-
-Share your object with the group and consider how you it could be/has been remade for today. 
-
-## Home work for week 5:
-Read the introduction to Postmodernism, a Very Short Introduction, Christopher Butler, 2002
-Watch [Catfish](http://watchdocumentaries.com/catfish/), Henry Joost & Ariel Schulman, 2010 
+Edinburgh Dictionary of Modernism (Online Resource) - available through UAL Library
+V&A (2019) What was Modernism. Available at: https://www.vam.ac.uk/articles/what-was-modernism (Accessed 18 September 2019) 
+Saunders, F. S. (1995) Hidden Hands - A Different History of Modernism - Ep 1 A Clean White World: London Channel 4. Available at: https://www.youtube.com/watch?v=RSLrceN9yzI
