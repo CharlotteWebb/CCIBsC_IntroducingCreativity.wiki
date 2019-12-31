@@ -10,3 +10,5 @@ Reading:
 
 * Boradkar, P. (2010) 'The Greed Imperative' in Designing things: A critical introduction to the culture of objects. Oxford: Berg Publishers.
 * Papnek, V. (1995) The Green Imperative. London: Thames and Hudson. 
+
+**Slides on Moodle :)**
