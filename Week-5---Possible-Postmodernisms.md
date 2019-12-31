@@ -1,5 +1,3 @@
-Possible Postmodernisms
-
 ![postmodernism meme gif](https://media.giphy.com/media/vEkRq6vrvWncY/giphy.gif)
 
 This session is all about Postmodernism(s). We will explore the various ways Postmodern artists, philosophers and writers relativised truth and look at Postmodern aesthetics and strategies for critiquing late capitalist society. 
