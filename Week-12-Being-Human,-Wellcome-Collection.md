@@ -8,10 +8,23 @@ Choose a piece in the exhibition that stands out to you (either because it stron
 
 Include:
 
-The name of the artist, date & title of the work, and where you saw it
-A careful observation and/or interaction with the artwork
-Your own opinions/impressions/interpretations (use comparisons with other cultural objects if you can)
-How the work relates to the artist’s other work
+* The name of the artist, date & title of the work, and where you saw it
+* A careful observation and/or interaction with the artwork
+* Your own opinions/impressions/interpretations (use comparisons with other cultural objects if you can)
+* How the work relates to the artist’s other work
+
+OR
+
+OR
+
+Create an alternative guide to the exhibition.
+
+Include: 
+
+* An introductory text about the exhibition (in your own words) 
+* A map 
+* Images and descriptions of selected artworks (photos if permitted and/or drawings)  
+
 Reading:
 
 * Faramarzi, S. (2017) Twisted Fairytales: Rachel Maclean’s candy-coloured, post-internet apocalypse, Available at: https://medium.com/@sabrinafaramarzi/twisted-fairytales-rachel-macleans-candy-coloured-post-internet-apocalypse-3488ca2914fa (Accessed: 30 December 2019) 
