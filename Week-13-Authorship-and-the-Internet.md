@@ -1,0 +1,1 @@
+This week we will explore authorship and its relationship to the internet. How have conventional notions of authorship been transformed as the web 'democratises' cultural production? 
